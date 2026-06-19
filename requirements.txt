@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-telegram-bot>=20.0
+pandas
+numpy
+ta
+oandapyV20
+streamlit
+sqlalchemy
+alpha_vantage
